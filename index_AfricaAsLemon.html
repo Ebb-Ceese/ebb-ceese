@@ -1,0 +1,189 @@
+<!--
+##################################################################################################################################
+##################################################################################################################################
+##################################################################################################################################
+LeoAi+RDM's Updated_FULL_SrcCode:
+=-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  
+  <!--
+  <title>261030t1708wCopilot_SimSplash</title>
+  =-->
+  <title>2611161646_2bAiModifydSrcCode_WebPg</title>
+  
+  <style>
+    :root {
+      --SimSplash_BgColor: maroon;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      
+      background: #111;                                     /* AiGnrtd ALMOST-Black bkgrnd. */
+      /*//background: #666; */                              /* RDM_Xprmnt; WORKd. */
+      
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Criterion 02 & 03: Main window */
+    #The_H5AllCntntArea {
+      box-sizing: border-box;
+      width: 80vw;
+      height: 70vh;
+      border: 10px solid green;
+      background-color: var(--SimSplash_BgColor);
+      display: flex;
+      flex-direction: row;
+      overflow: hidden;
+    }
+
+    /* Left half: SimSplash_BanrText */
+    #SimSplash_BanrText {
+      flex: 1 1 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: gold;
+      font-family: "Bradley Hand ITC", "Brush Script MT", cursive;
+      font-weight: bold;
+      font-size: 3.5vw;
+      text-align: center;
+      line-height: 1.4;
+      /* Stroke */
+      -webkit-text-stroke-width: 5px;
+      -webkit-text-stroke-color: black;
+      text-stroke-width: 5px;
+      text-stroke-color: black;
+    }
+
+    /* Right half: Africa graphic container */
+    #SimSplash_AfricaGrfcWrapper {
+      flex: 1 1 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* SVG Africa graphic */
+    #SimSplash_AfricaGrfc {
+      width: 90%;
+      height: 90%;
+    }
+
+    #SimSplash_AfricaGrfc path {
+      fill: black;          /* interior fill */
+      stroke: yellow;       /* coastline outline */
+      stroke-width: 5px;
+    }
+  </style>
+</head>
+<body>
+  <div id="The_H5AllCntntArea">
+    <!-- Criterion 04: Banner text -->
+    <div id="SimSplash_BanrText">
+      African<br>Mysteries<br>1829
+    </div>
+
+    <!-- Criterion 05–07: Africa silhouette (very low-res, Mercator-like) -->
+    <div id="SimSplash_AfricaGrfcWrapper">
+      <svg id="SimSplash_AfricaGrfc" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-label="Africa silhouette">
+        <!--
+          Very low-resolution, stylized outline of Africa including Sinai,
+          excluding Madagascar and Arabian Peninsula.
+        -->
+        <path d="
+          M 40 5
+          L 45 10
+          L 50 12
+          L 55 15
+          L 60 20
+          L 63 25
+          L 65 30
+          L 67 35
+          L 68 40
+          L 70 45
+          L 72 50
+          L 73 55
+          L 72 60
+          L 70 65
+          L 68 70
+          L 65 75
+          L 60 80
+          L 55 83
+          L 50 85
+          L 45 87
+          L 42 90
+          L 40 95
+          L 35 92
+          L 32 88
+          L 30 83
+          L 28 78
+          L 26 72
+          L 25 67
+          L 24 62
+          L 23 57
+          L 22 52
+          L 22 47
+          L 23 42
+          L 25 38
+          L 27 34
+          L 30 30
+          L 33 27
+          L 36 24
+          L 38 20
+          L 39 15
+          Z
+        " />
+        <!-- Simple Sinai Peninsula bump (attached to NE corner) -->
+        <path d="
+          M 60 20
+          L 65 18
+          L 70 20
+          L 68 23
+          L 63 25
+          Z
+        " />
+      </svg>
+    </div>
+  </div>
+
+  <script>
+    // Simple ES2015 usage (EcmaScript 2015)
+    const simSplashInit = () => {
+      const mainArea = document.getElementById("The_H5AllCntntArea");
+      if (mainArea) {
+        console.log("SimSplash WebPage initialized:", mainArea.id);
+      }
+    };
+
+    document.addEventListener("DOMContentLoaded", simSplashInit);
+
+    // Criterion 01: Report current Window dimensions (px) to the Console
+    const reportWindowSize = () => {
+      const w = window.innerWidth;   // viewport width incl. scrollbar
+      const h = window.innerHeight;  // viewport height incl. scrollbar
+      console.log(`Window size -> total width: ${w}px, total height: ${h}px`);
+      // Full document size (incl. off-screen content), for reference:
+      console.log(`Document size -> scrollWidth: ${document.documentElement.scrollWidth}px, ` +
+                  `scrollHeight: ${document.documentElement.scrollHeight}px`);
+    };
+
+    document.addEventListener("DOMContentLoaded", () => {
+      simSplashInit();
+      reportWindowSize();
+    });
+
+    // Keep the Console updated when the Window is resized
+    window.addEventListener("resize", reportWindowSize);
+  </script>
+
+</body>
+</html>

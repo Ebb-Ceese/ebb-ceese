@@ -2,188 +2,265 @@
 ##################################################################################################################################
 ##################################################################################################################################
 ##################################################################################################################################
-LeoAi+RDM's Updated_FULL_SrcCode:
+OperaAi's Gnd_SrcCode  (Works GREAT):
+                        ###########
+                        ##### #####
+                              #####
 =-->
 <!DOCTYPE html>
+<!-- Save as: 2611160821_1366x768pxBorderdScrn_AiGndWebPg.html -->
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   
-  <!--
-  <title>261030t1708wCopilot_SimSplash</title>
-  =-->
-  <title>2611161646_2bAiModifydSrcCode_WebPg</title>
-  
+  <title>2611160821_1366x768pxBorderdScrn_AiGndWebPg</title>
+      <!-- ######## ###########
+                    ########### =-->
+
   <style>
+    @import url("https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400&display=swap");
+                     /*//####################
+                         ##### ##########
+                         ##### ######        */                           /* RDM: NOTE "fonts.googleapis.com", next.
+                                                                                         ####################
+                                                                                         ##### ######               */
+
     :root {
-      --SimSplash_BgColor: maroon;
+      --uH5AllCntntArea_BgColor: Chocolate;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      min-height: 100%;
     }
 
     body {
+      width: max-content;
+      min-width: 100%;
+      background: #eeeeee;
+    }
+
+    /*
+      The specified 1366 × 768 dimensions include both borders.
+                    ##########################################
+                    ##########            ####################
+                                          ####################
+      Smaller viewports can scroll without distorting the screen.
+      #################
+              #########
+    */
+    #uTheH5AllCntntArea {
+      width: 1366px;
+      height: 768px;
+      
+      border: 20px solid Black;
+      background: var(--uH5AllCntntArea_BgColor);
+    }
+
+    .inner-border {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      width: 100%;
+      height: 100%;
+      border: 20px solid Green;
+    }
+
+    .banner-half {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100%;
+      min-width: 0;
+    }
+
+    #uBannerText {
       margin: 0;
-      padding: 0;
-      
-      background: #111;                                     /* AiGnrtd ALMOST-Black bkgrnd. */
-      /*//background: #666; */                              /* RDM_Xprmnt; WORKd. */
-      
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-      font-family: Arial, sans-serif;
-    }
-
-    /* Criterion 02 & 03: Main window */
-    #The_H5AllCntntArea {
-      box-sizing: border-box;
-      width: 80vw;
-      height: 70vh;
-      border: 10px solid green;
-      background-color: var(--SimSplash_BgColor);
-      display: flex;
-      flex-direction: row;
-      overflow: hidden;
-    }
-
-    /* Left half: SimSplash_BanrText */
-    #SimSplash_BanrText {
-      flex: 1 1 50%;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      color: gold;
+      color: Black;
       font-family: "Bradley Hand ITC", "Brush Script MT", cursive;
-      font-weight: bold;
-      font-size: 3.5vw;
-      text-align: center;
-      line-height: 1.4;
-      /* Stroke */
-      -webkit-text-stroke-width: 5px;
-      -webkit-text-stroke-color: black;
-      text-stroke-width: 5px;
-      text-stroke-color: black;
+      
+      /*//font-size: 36px; */                                     /* OperaAi-gnrtd Per RDMzPrompt. */   /* RDM: NOTE the "px". */
+      font-size: 72px;                                            /* RDM: NOTE the "px". */
+      
+      /*//font-weight: 400; */                                    /* OperaAi-gnrtd Per RDMzPrompt. */   /* RDM: Note NO fontUnitsSpec. */
+      font-weight: 900;                                           /* RDMifyd. */
+      
+      line-height: 1.65;
+      
+      /*//-webkit-text-stroke: 1px Gold; */                       /* OperaAi-gnrtd Per RDMzPrompt. */
+      -webkit-text-stroke: 1px Black;                             /* RDMifyd. */
+      
+      paint-order: stroke fill;
     }
 
-    /* Right half: Africa graphic container */
-    #SimSplash_AfricaGrfcWrapper {
-      flex: 1 1 50%;
-      display: flex;
-      justify-content: center;
-      align-items: center;
+    #uBannerText span {
+      display: block;
     }
 
-    /* SVG Africa graphic */
-    #SimSplash_AfricaGrfc {
-      width: 90%;
-      height: 90%;
+    #uAfricaGrfc {
+      display: block;
+      width: 100%; 
+      height: 100%;
+      padding: 12px;
+      overflow: visible;
     }
 
-    #SimSplash_AfricaGrfc path {
-      fill: black;          /* interior fill */
-      stroke: yellow;       /* coastline outline */
+    #africa-coastline {
+      fill: Black;
+      stroke: Yellow;
       stroke-width: 5px;
+      stroke-linejoin: round;
+      vector-effect: non-scaling-stroke;
     }
   </style>
 </head>
 <body>
-  <div id="The_H5AllCntntArea">
-    <!-- Criterion 04: Banner text -->
-    <div id="SimSplash_BanrText">
-      African<br>Mysteries<br>1829
-    </div>
+  <main id="uTheH5AllCntntArea" aria-label="1366 by 768 double-bordered screen">
+    <div class="inner-border">
+      <section class="banner-half" aria-label="Screen banner">
+        <h1 id="uBannerText">
+          <span>1366_PxsW x</span>
+          <span>768_PxsH</span>
+          <span>Dbl-Borderd</span>
+          <span>Screen</span>
+        </h1>
+      </section>
 
-    <!-- Criterion 05–07: Africa silhouette (very low-res, Mercator-like) -->
-    <div id="SimSplash_AfricaGrfcWrapper">
-      <svg id="SimSplash_AfricaGrfc" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-label="Africa silhouette">
-        <!--
-          Very low-resolution, stylized outline of Africa including Sinai,
-          excluding Madagascar and Arabian Peninsula.
-        -->
-        <path d="
-          M 40 5
-          L 45 10
-          L 50 12
-          L 55 15
-          L 60 20
-          L 63 25
-          L 65 30
-          L 67 35
-          L 68 40
-          L 70 45
-          L 72 50
-          L 73 55
-          L 72 60
-          L 70 65
-          L 68 70
-          L 65 75
-          L 60 80
-          L 55 83
-          L 50 85
-          L 45 87
-          L 42 90
-          L 40 95
-          L 35 92
-          L 32 88
-          L 30 83
-          L 28 78
-          L 26 72
-          L 25 67
-          L 24 62
-          L 23 57
-          L 22 52
-          L 22 47
-          L 23 42
-          L 25 38
-          L 27 34
-          L 30 30
-          L 33 27
-          L 36 24
-          L 38 20
-          L 39 15
-          Z
-        " />
-        <!-- Simple Sinai Peninsula bump (attached to NE corner) -->
-        <path d="
-          M 60 20
-          L 65 18
-          L 70 20
-          L 68 23
-          L 63 25
-          Z
-        " />
+      <svg
+        id="uAfricaGrfc"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 620 664"
+        preserveAspectRatio="xMidYMid meet"
+        role="img"
+        aria-labelledby="africa-title africa-description"
+      >
+        <title id="africa-title">African continent, Mercator projection</title>
+        <desc id="africa-description">
+          A black silhouette outlined in yellow, including the Sinai Peninsula
+          and excluding Madagascar and the Arabian Peninsula. The mainland
+          coastline is represented by a single closed polygon.
+        </desc>
+        <polygon id="africa-coastline" points="0,0 1,0 0,1"></polygon>
       </svg>
     </div>
-  </div>
+  </main>
 
   <script>
-    // Simple ES2015 usage (EcmaScript 2015)
-    const simSplashInit = () => {
-      const mainArea = document.getElementById("The_H5AllCntntArea");
-      if (mainArea) {
-        console.log("SimSplash WebPage initialized:", mainArea.id);
-      }
-    };
+    'use strict';
 
-    document.addEventListener("DOMContentLoaded", simSplashInit);
+    window.name = 'uTheH5AllCntntArea';
 
-    // Criterion 01: Report current Window dimensions (px) to the Console
-    const reportWindowSize = () => {
-      const w = window.innerWidth;   // viewport width incl. scrollbar
-      const h = window.innerHeight;  // viewport height incl. scrollbar
-      console.log(`Window size -> total width: ${w}px, total height: ${h}px`);
-      // Full document size (incl. off-screen content), for reference:
-      console.log(`Document size -> scrollWidth: ${document.documentElement.scrollWidth}px, ` +
-                  `scrollHeight: ${document.documentElement.scrollHeight}px`);
-    };
+    /*
+      Mainland coastline vertices in longitude/latitude, proceeding clockwise.
+      Sinai is connected across the Suez isthmus. Islands are intentionally
+      omitted. SVG polygons close automatically; no second shape is needed.
+    */
+    const coastline = [
+      [-5.92, 35.79], [-5.35, 35.92], [-4.35, 35.22],
+      [-3.00, 35.28], [-2.20, 35.10], [-1.20, 35.60],
+      [0.10, 35.88], [1.00, 36.50], [2.95, 36.80],
+      [4.50, 36.90], [6.40, 37.08], [8.60, 36.94],
+      [9.80, 37.33], [10.30, 36.85], [11.10, 37.08],
+      [10.55, 35.80], [10.95, 35.05], [10.15, 34.30],
+      [11.10, 33.55], [12.20, 32.85], [13.20, 32.90],
+      [15.10, 32.40], [15.60, 31.55], [17.10, 30.85],
+      [18.60, 30.35], [19.70, 30.55], [20.10, 31.20],
+      [19.95, 32.10], [21.00, 32.75], [22.70, 32.90],
+      [23.20, 32.20], [25.10, 31.65], [27.30, 31.35],
+      [29.00, 30.85], [30.10, 31.40], [31.10, 31.60],
+      [32.10, 31.25], [32.55, 31.10], [33.80, 31.15],
+      [34.22, 31.32], [34.45, 30.75], [34.90, 29.50],
+      [34.60, 28.75], [34.43, 28.05], [34.25, 27.75],
+      [33.75, 28.20], [33.20, 28.90], [32.65, 29.55],
+      [32.55, 29.95], [32.35, 29.55], [32.80, 28.65],
+      [33.55, 27.85], [33.95, 26.80], [34.45, 25.80],
+      [35.15, 24.10], [35.65, 23.15], [36.85, 22.00],
+      [37.25, 20.40], [37.35, 19.10], [38.45, 17.50],
+      [39.15, 15.70], [40.10, 15.00], [41.10, 14.30],
+      [42.30, 13.20], [43.10, 12.65], [43.35, 11.55],
+      [42.65, 11.65], [43.05, 11.00], [44.30, 10.45],
+      [45.80, 10.70], [47.40, 11.10], [49.10, 11.35],
+      [50.70, 11.95], [51.25, 11.82], [51.05, 10.50],
+      [50.80, 9.40], [49.80, 7.90], [48.60, 6.00],
+      [47.10, 4.45], [45.85, 3.10], [44.05, 1.45],
+      [42.55, -0.40], [41.55, -1.70], [40.85, -2.30],
+      [40.15, -3.30], [39.65, -4.65], [38.85, -6.05],
+      [39.55, -7.10], [39.30, -8.30], [39.80, -10.00],
+      [40.45, -10.50], [40.55, -12.40], [40.65, -14.30],
+      [40.10, -16.00], [38.85, -17.15], [37.10, -17.90],
+      [35.75, -19.00], [34.75, -19.90], [35.35, -21.60],
+      [35.55, -22.65], [35.35, -24.00], [34.50, -24.80],
+      [32.90, -25.55], [32.85, -26.85], [32.10, -28.00],
+      [31.25, -29.20], [30.15, -30.40], [28.85, -32.00],
+      [27.00, -33.00], [25.70, -33.95], [23.50, -34.00],
+      [22.50, -34.15], [21.10, -34.35], [20.00, -34.83],
+      [18.75, -34.35], [18.45, -34.30], [18.35, -33.10],
+      [17.85, -32.80], [17.10, -30.85], [16.45, -28.60],
+      [15.25, -26.15], [14.50, -23.80], [14.45, -22.00],
+      [13.40, -20.00], [12.00, -18.50], [11.75, -17.20],
+      [11.85, -15.75], [12.35, -13.45], [13.55, -12.60],
+      [13.85, -11.00], [13.20, -9.00], [12.30, -6.10],
+      [12.15, -5.00], [11.10, -3.90], [9.85, -2.65],
+      [9.25, -1.30], [9.35, 0.30], [9.65, 1.05],
+      [9.30, 2.30], [9.85, 3.10], [9.00, 4.05],
+      [8.45, 4.55], [7.10, 4.45], [6.00, 4.25],
+      [5.00, 5.30], [4.50, 6.35], [2.70, 6.40],
+      [1.00, 5.90], [-0.10, 5.60], [-1.85, 4.75],
+      [-3.10, 5.10], [-5.10, 5.05], [-7.50, 4.35],
+      [-9.30, 5.10], [-10.80, 6.10], [-11.55, 6.90],
+      [-12.85, 7.75], [-13.25, 8.50], [-13.15, 9.10],
+      [-14.40, 10.10], [-15.35, 10.80], [-16.35, 11.20],
+      [-16.75, 12.35], [-16.75, 13.10], [-17.10, 14.10],
+      [-17.55, 14.75], [-16.55, 16.05], [-16.20, 17.50],
+      [-16.05, 19.00], [-16.45, 19.45], [-16.25, 20.50],
+      [-17.05, 20.80], [-16.85, 21.85], [-16.15, 23.15],
+      [-15.00, 24.70], [-14.50, 26.00], [-13.20, 27.65],
+      [-11.10, 28.15], [-10.00, 29.00], [-9.60, 30.35],
+      [-9.85, 31.45], [-9.10, 32.55], [-8.00, 33.30],
+      [-6.95, 34.00], [-6.10, 35.15]
+    ];
 
-    document.addEventListener("DOMContentLoaded", () => {
-      simSplashInit();
-      reportWindowSize();
+    const radians = Math.PI / 180;
+
+    const projected = coastline.map(function (coordinate) {
+      return [
+        coordinate[0] * radians,
+        -Math.log(Math.tan(Math.PI / 4 + coordinate[1] * radians / 2))
+      ];
     });
 
-    // Keep the Console updated when the Window is resized
-    window.addEventListener("resize", reportWindowSize);
-  </script>
+    const xs = projected.map(function (point) { return point[0]; });
+    const ys = projected.map(function (point) { return point[1]; });
+    const minX = Math.min.apply(null, xs);
+    const maxX = Math.max.apply(null, xs);
+    const minY = Math.min.apply(null, ys);
+    const maxY = Math.max.apply(null, ys);
 
+    const width = 620;
+    const height = 664;
+    const margin = 10;
+    const scale = Math.min(
+      (width - 2 * margin) / (maxX - minX),
+      (height - 2 * margin) / (maxY - minY)
+    );
+    const offsetX = (width - (maxX - minX) * scale) / 2;
+    const offsetY = (height - (maxY - minY) * scale) / 2;
+
+    document.getElementById('africa-coastline').setAttribute(
+      'points',
+      projected.map(function (point) {
+        const x = offsetX + (point[0] - minX) * scale;
+        const y = offsetY + (point[1] - minY) * scale;
+        return x.toFixed(2) + ',' + y.toFixed(2);
+      }).join(' ')
+    );
+  </script>
 </body>
 </html>
+
